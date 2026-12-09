@@ -1,0 +1,739 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Eriton Almeida Advocacia & Assessoria. Atendimento jurídico com ética, transparência e dedicação em Cerejeiras, Rondônia.">
+<title>Eriton Almeida | Advocacia & Assessoria</title>
+
+<style>
+:root {
+  --navy: #101e35;
+  --navy2: #172b49;
+  --gold: #c6a66b;
+  --light: #f7f7f5;
+  --white: #fff;
+  --text: #293445;
+  --muted: #6b7280;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Georgia, 'Times New Roman', serif;
+  color: var(--text);
+  background: var(--white);
+  line-height: 1.7;
+}
+
+h1, h2, h3, nav, button, .btn {
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  width: min(1120px, 90%);
+  margin: auto;
+}
+
+header {
+  background: var(--navy);
+  color: white;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 3px 18px #0002;
+}
+
+.navbar {
+  min-height: 82px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.logo {
+  font-size: 19px;
+  font-weight: bold;
+  line-height: 1.3;
+  letter-spacing: .5px;
+}
+
+.logo span {
+  display: block;
+  color: var(--gold);
+  font-size: 10px;
+  letter-spacing: 3px;
+  font-weight: normal;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #eee;
+  font-size: 13px;
+  transition: .3s;
+}
+
+nav a:hover {
+  color: var(--gold);
+}
+
+.btn {
+  display: inline-block;
+  padding: 13px 23px;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: bold;
+  border-radius: 3px;
+  transition: .3s;
+  cursor: pointer;
+}
+
+.btn-gold {
+  background: var(--gold);
+  color: var(--navy);
+}
+
+.btn-gold:hover {
+  background: #dfc28d;
+  transform: translateY(-2px);
+}
+
+.btn-outline {
+  border: 1px solid #ffffff99;
+  color: white;
+}
+
+.btn-outline:hover {
+  border-color: var(--gold);
+  color: var(--gold);
+}
+
+.hero {
+  background:
+    linear-gradient(90deg, rgba(12,25,44,.97), rgba(12,25,44,.76)),
+    url('https://images.unsplash.com/photo-1505664194779-8beaceb93744?auto=format&fit=crop&w=1800&q=85')
+    center/cover;
+  min-height: 610px;
+  display: flex;
+  align-items: center;
+  color: white;
+}
+
+.hero-content {
+  max-width: 700px;
+  padding: 90px 0;
+}
+
+.eyebrow {
+  color: var(--gold);
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-size: 11px;
+  font-family: Arial, sans-serif;
+  margin-bottom: 22px;
+}
+
+.hero h1 {
+  font-size: clamp(35px, 5vw, 59px);
+  line-height: 1.13;
+  margin-bottom: 25px;
+  font-weight: 500;
+}
+
+.hero p {
+  color: #d8dee8;
+  font-size: 17px;
+  max-width: 570px;
+  margin-bottom: 34px;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 13px;
+}
+
+section {
+  padding: 95px 0;
+  scroll-margin-top: 80px;
+}
+
+.section-heading {
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto 50px;
+}
+
+.section-heading .eyebrow {
+  margin-bottom: 12px;
+}
+
+.section-heading h2 {
+  color: var(--navy);
+  font-size: clamp(27px, 4vw, 39px);
+  margin-bottom: 15px;
+}
+
+.section-heading p {
+  color: var(--muted);
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 65px;
+  align-items: center;
+}
+
+.about-image {
+  height: 430px;
+  background:
+    url('https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1000&q=85')
+    center/cover;
+  border-radius: 3px;
+  position: relative;
+}
+
+.about-image::after {
+  content: "";
+  position: absolute;
+  inset: 15px -15px -15px 15px;
+  border: 1px solid var(--gold);
+  z-index: -1;
+}
+
+.about-text h2 {
+  font-size: 35px;
+  color: var(--navy);
+  line-height: 1.2;
+  margin-bottom: 22px;
+}
+
+.about-text p {
+  color: var(--muted);
+  margin-bottom: 18px;
+}
+
+.gold-line {
+  width: 55px;
+  height: 3px;
+  background: var(--gold);
+  margin: 20px 0;
+}
+
+.areas {
+  background: var(--light);
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.card {
+  background: white;
+  padding: 34px 27px;
+  border: 1px solid #e9e9e6;
+  transition: .3s;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 15px 35px #14243a12;
+  border-color: var(--gold);
+}
+
+.card-icon {
+  font-size: 29px;
+  color: var(--gold);
+  margin-bottom: 18px;
+}
+
+.card h3 {
+  color: var(--navy);
+  font-size: 18px;
+  margin-bottom: 12px;
+}
+
+.card p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.differentials {
+  background: var(--navy);
+  color: white;
+}
+
+.differentials .section-heading h2 {
+  color: white;
+}
+
+.differentials .section-heading p {
+  color: #c2cad5;
+}
+
+.differentials .card {
+  background: #192d49;
+  border-color: #34445b;
+}
+
+.differentials .card h3 {
+  color: white;
+}
+
+.differentials .card p {
+  color: #c2cad5;
+}
+
+.contact {
+  background: var(--light);
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 35px;
+}
+
+.contact-info, .contact-box {
+  background: white;
+  padding: 35px;
+  border: 1px solid #ececec;
+}
+
+.contact-info h3, .contact-box h3 {
+  color: var(--navy);
+  font-size: 22px;
+  margin-bottom: 25px;
+}
+
+.contact-item {
+  margin-bottom: 23px;
+}
+
+.contact-item strong {
+  display: block;
+  color: var(--navy);
+  font-family: Arial, sans-serif;
+  font-size: 13px;
+}
+
+.contact-item p, .contact-item a {
+  color: var(--muted);
+  text-decoration: none;
+  font-size: 15px;
+}
+
+.contact-item a:hover {
+  color: var(--gold);
+}
+
+.contact-box {
+  background: var(--navy);
+  color: white;
+}
+
+.contact-box h3 {
+  color: white;
+}
+
+.contact-box p {
+  color: #cbd3df;
+  margin-bottom: 28px;
+}
+
+footer {
+  background: #0a1628;
+  color: #c4cad3;
+  padding: 45px 0 20px;
+}
+
+.footer-grid {
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+  flex-wrap: wrap;
+  padding-bottom: 35px;
+}
+
+.footer-brand {
+  color: white;
+  font-size: 19px;
+  font-weight: bold;
+}
+
+.footer-brand span {
+  display: block;
+  color: var(--gold);
+  font-size: 10px;
+  letter-spacing: 3px;
+}
+
+footer p {
+  font-size: 13px;
+  margin-top: 10px;
+}
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+}
+
+.footer-links a {
+  color: #c4cad3;
+  text-decoration: none;
+  font-family: Arial, sans-serif;
+  font-size: 12px;
+}
+
+.footer-links a:hover {
+  color: var(--gold);
+}
+
+.copyright {
+  border-top: 1px solid #ffffff20;
+  padding-top: 18px;
+  text-align: center;
+  font-size: 11px;
+  color: #8994a4;
+}
+
+.whatsapp {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  z-index: 999;
+  background: #20bd68;
+  color: white;
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  font-family: Arial, sans-serif;
+  font-size: 25px;
+  box-shadow: 0 5px 20px #0003;
+}
+
+.menu-toggle {
+  display: none;
+  background: none;
+  border: 0;
+  color: white;
+  font-size: 27px;
+  cursor: pointer;
+}
+
+@media(max-width: 850px) {
+  .menu-toggle { display: block; }
+
+  nav {
+    display: none;
+    position: absolute;
+    top: 82px;
+    left: 0;
+    width: 100%;
+    background: var(--navy);
+    padding: 25px;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 20px;
+  }
+
+  nav.active { display: flex; }
+
+  .about-grid, .contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-grid { gap: 45px; }
+  .about-image { height: 330px; }
+
+  .cards { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media(max-width: 560px) {
+  section { padding: 70px 0; }
+  .cards { grid-template-columns: 1fr; }
+  .hero { min-height: 560px; }
+  .hero p { font-size: 15px; }
+  .contact-info, .contact-box { padding: 25px; }
+  .footer-grid { flex-direction: column; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="container navbar">
+    <div class="logo">
+      ERITON ALMEIDA
+      <span>ADVOCACIA & ASSESSORIA</span>
+    </div>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">☰</button>
+
+    <nav id="navMenu">
+      <a href="#inicio">Início</a>
+      <a href="#escritorio">O Escritório</a>
+      <a href="#atuacao">Áreas de Atuação</a>
+      <a href="#diferenciais">Diferenciais</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="inicio">
+  <div class="container">
+    <div class="hero-content">
+      <div class="eyebrow">Advocacia & Assessoria Jurídica</div>
+
+      <h1>Compromisso, estratégia e dedicação na defesa dos seus direitos.</h1>
+
+      <p>
+        Atendimento jurídico pautado pela ética, transparência e
+        responsabilidade, com atenção às necessidades de cada cliente.
+      </p>
+
+      <div class="hero-actions">
+        <a class="btn btn-gold" href="#contato">Entre em contato</a>
+        <a class="btn btn-outline" href="#escritorio">Conheça o escritório</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="escritorio">
+  <div class="container about-grid">
+    <div class="about-image" role="img" aria-label="Ambiente profissional de escritório"></div>
+
+    <div class="about-text">
+      <div class="eyebrow">Quem somos</div>
+      <h2>Atuação jurídica com seriedade e compromisso.</h2>
+      <div class="gold-line"></div>
+
+      <p>
+        O Eriton Almeida Advocacia & Assessoria tem como compromisso
+        oferecer atendimento jurídico pautado pela ética, transparência
+        e dedicação.
+      </p>
+
+      <p>
+        Cada situação é tratada com atenção e responsabilidade,
+        buscando compreender as necessidades de cada cliente e
+        apresentar orientações adequadas ao seu caso.
+      </p>
+
+      <a href="#contato" class="btn btn-gold">Fale conosco</a>
+    </div>
+  </div>
+</section>
+
+<section class="areas" id="atuacao">
+  <div class="container">
+    <div class="section-heading">
+      <div class="eyebrow">Áreas de atuação</div>
+      <h2>Orientação jurídica em diferentes áreas.</h2>
+      <p>
+        Conheça algumas áreas de atuação do escritório.
+        As especialidades devem ser confirmadas diretamente com o advogado.
+      </p>
+    </div>
+
+    <div class="cards">
+      <article class="card">
+        <div class="card-icon">§</div>
+        <h3>Direito Civil</h3>
+        <p>
+          Orientação e atuação em questões relacionadas às relações
+          civis, direitos e obrigações.
+        </p>
+      </article>
+
+      <article class="card">
+        <div class="card-icon">⚖</div>
+        <h3>Direito do Consumidor</h3>
+        <p>
+          Orientação em questões relacionadas às relações de consumo
+          e aos direitos dos consumidores.
+        </p>
+      </article>
+
+      <article class="card">
+        <div class="card-icon">▤</div>
+        <h3>Direito Contratual</h3>
+        <p>
+          Análise e orientação sobre contratos, cláusulas e relações
+          jurídicas contratuais.
+        </p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="differentials" id="diferenciais">
+  <div class="container">
+    <div class="section-heading">
+      <div class="eyebrow">Nosso compromisso</div>
+      <h2>Princípios que orientam nossa atuação.</h2>
+      <p>
+        Uma relação profissional baseada em confiança, clareza e
+        responsabilidade.
+      </p>
+    </div>
+
+    <div class="cards">
+      <article class="card">
+        <div class="card-icon">◇</div>
+        <h3>Ética profissional</h3>
+        <p>Atuação orientada pelo respeito às normas e princípios da advocacia.</p>
+      </article>
+
+      <article class="card">
+        <div class="card-icon">◎</div>
+        <h3>Transparência</h3>
+        <p>Comunicação clara e responsável durante o atendimento.</p>
+      </article>
+
+      <article class="card">
+        <div class="card-icon">✧</div>
+        <h3>Dedicação</h3>
+        <p>Atenção às particularidades de cada situação apresentada.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contato">
+  <div class="container">
+    <div class="section-heading">
+      <div class="eyebrow">Fale conosco</div>
+      <h2>Entre em contato com o escritório.</h2>
+      <p>
+        Utilize nossos canais de atendimento para obter informações
+        sobre o escritório e solicitar atendimento.
+      </p>
+    </div>
+
+    <div class="contact-grid">
+      <div class="contact-info">
+        <h3>Informações de contato</h3>
+
+        <div class="contact-item">
+          <strong>Telefone / WhatsApp</strong>
+          <a href="https://wa.me/5569984662187" target="_blank" rel="noopener">
+            (69) 98466-2187
+          </a>
+        </div>
+
+        <div class="contact-item">
+          <strong>E-mail</strong>
+          <a href="mailto:adveriton1@gmail.com">
+            adveriton1@gmail.com
+          </a>
+        </div>
+
+        <div class="contact-item">
+          <strong>Endereço</strong>
+          <p>Avenida das Nações, 2256, Centro, Cerejeiras – RO.</p>
+        </div>
+
+        <div class="contact-item">
+          <strong>Localização</strong>
+          <a href="https://www.google.com/maps/search/?api=1&query=Avenida+das+Nações+2256+Cerejeiras+RO"
+             target="_blank" rel="noopener">
+            Abrir localização no Google Maps →
+          </a>
+        </div>
+      </div>
+
+      <div class="contact-box">
+        <h3>Como podemos ajudar?</h3>
+        <p>
+          Entre em contato pelo WhatsApp para conversar com o escritório
+          e obter informações sobre o atendimento.
+        </p>
+
+        <a class="btn btn-gold"
+           href="https://wa.me/5569984662187?text=Olá!%20Gostaria%20de%20obter%20informações%20sobre%20o%20atendimento."
+           target="_blank" rel="noopener">
+          Conversar pelo WhatsApp
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">
+          ERITON ALMEIDA
+          <span>ADVOCACIA & ASSESSORIA</span>
+        </div>
+        <p>Ética, transparência e compromisso profissional.</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="#inicio">Início</a>
+        <a href="#escritorio">O Escritório</a>
+        <a href="#atuacao">Atuação</a>
+        <a href="#contato">Contato</a>
+      </div>
+    </div>
+
+    <div class="copyright">
+      © <span id="year"></span> Eriton Almeida Advocacia & Assessoria.
+      Todos os direitos reservados.
+      <p>As informações deste site são institucionais e não substituem uma consulta jurídica.</p>
+    </div>
+  </div>
+</footer>
+
+<a class="whatsapp"
+   href="https://wa.me/5569984662187"
+   target="_blank"
+   rel="noopener"
+   aria-label="Fale pelo WhatsApp">W</a>
+
+<script>
+const menuToggle = document.getElementById("menuToggle");
+const navMenu = document.getElementById("navMenu");
+
+menuToggle.addEventListener("click", () => {
+  navMenu.classList.toggle("active");
+});
+
+document.querySelectorAll("#navMenu a").forEach(link => {
+  link.addEventListener("click", () => {
+    navMenu.classList.remove("active");
+  });
+});
+
+document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
